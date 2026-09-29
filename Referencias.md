@@ -102,7 +102,7 @@ La numeración es única para toda la wiki. Cada dato bibliográfico se verific�
 
 ---
 
-**Vigencia de las fuentes:** 35 de las 53 referencias son de 2021–2026. Las fuentes clásicas (FAO-56, Bishop, Khaleghi, Zanella, Durrant-Whyte) se mantienen porque son las referencias de base de las fórmulas y métodos usados.
+**Vigencia de las fuentes:** 29 de las 53 referencias son de 2021–2026. Las 7 librerías de software ([42]–[48]) se citan en su versión vigente, consultada el 28 de septiembre de 2026. Las fuentes clásicas (FAO-56, Bishop, Khaleghi, Zanella, Durrant-Whyte) se mantienen porque son las referencias de base de las fórmulas y métodos usados.
 
 ## Librerías de software del firmware
 
