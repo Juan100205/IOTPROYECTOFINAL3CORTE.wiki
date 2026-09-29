@@ -102,4 +102,32 @@ La numeración es única para toda la wiki. Cada dato bibliográfico se verific�
 
 ---
 
-**Vigencia de las fuentes:** 24 de las 41 referencias son de 2021–2026. Las fuentes clásicas (FAO-56, Bishop, Khaleghi, Zanella, Durrant-Whyte) se mantienen porque son las referencias de base de las fórmulas y métodos usados.
+**Vigencia de las fuentes:** 35 de las 53 referencias son de 2021–2026. Las fuentes clásicas (FAO-56, Bishop, Khaleghi, Zanella, Durrant-Whyte) se mantienen porque son las referencias de base de las fórmulas y métodos usados.
+
+## Librerías de software del firmware
+
+[42] O. Kraus, "U8g2: Library for monochrome displays, version 2," GitHub. [En línea]. Disponible: https://github.com/olikraus/u8g2. [Accedido: 28 Sep. 2026].
+
+[43] Adafruit Industries, "DHT sensor library," GitHub. [En línea]. Disponible: https://github.com/adafruit/DHT-sensor-library. [Accedido: 28 Sep. 2026].
+
+[44] Adafruit Industries, "Adafruit BMP280 Library," GitHub. [En línea]. Disponible: https://github.com/adafruit/Adafruit_BMP280_Library. [Accedido: 28 Sep. 2026].
+
+[45] Adafruit Industries, "Adafruit Unified Sensor Driver," GitHub. [En línea]. Disponible: https://github.com/adafruit/Adafruit_Sensor. [Accedido: 28 Sep. 2026].
+
+[46] P. Stoffregen, "OneWire Library," GitHub. [En línea]. Disponible: https://github.com/PaulStoffregen/OneWire. [Accedido: 28 Sep. 2026].
+
+[47] M. Burton, "Arduino Library for Maxim Temperature Integrated Circuits (DallasTemperature)," GitHub. [En línea]. Disponible: https://github.com/milesburton/Arduino-Temperature-Control-Library. [Accedido: 28 Sep. 2026].
+
+[48] Mbed TLS Project, "Mbed TLS," GitHub. [En línea]. Disponible: https://github.com/Mbed-TLS/mbedtls. [Accedido: 28 Sep. 2026].
+
+## Fuentes de precios (modelo de negocio)
+
+[49] YoRobotics, "Tienda de componentes electrónicos," Bogotá, Colombia. [En línea]. Disponible: https://yorobotics.co. [Accedido: 28 Sep. 2026].
+
+[50] YoRobotics, "Sensor presión absoluta MD-PS002 15-100PSI 150KPA." [En línea]. Disponible: https://yorobotics.co/producto/sensor-presion-absoluta-md-ps002-15-100psi-150kpa-arduino/. [Accedido: 28 Sep. 2026].
+
+[51] YoRobotics, "Módulo conversor análogo digital HX711 24 bits." [En línea]. Disponible: https://yorobotics.co/producto/conversor-hx711-modulo-24-bits-arduino-celda-carga-nuevo-2/. [Accedido: 28 Sep. 2026].
+
+[52] YoRobotics, "Sensor humedad temperatura DHT11 con PCB." [En línea]. Disponible: https://yorobotics.co/producto/sensor-humedad-temperatura-dht11-dht-11-con-pcb-arduino/. [Accedido: 28 Sep. 2026].
+
+[53] Electronilab, "Protoboard adhesiva MB102 830 puntos 16.5 cm x 5.5 cm," Bogotá, Colombia. [En línea]. Disponible: https://electronilab.co/tienda/protoboard-adhesiva-mb102-830-puntos-16-5cm-x-5-5cm/. [Accedido: 28 Sep. 2026].
