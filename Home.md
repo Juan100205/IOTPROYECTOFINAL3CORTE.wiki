@@ -27,4 +27,4 @@ Prototipo IoT de bajo costo basado en ESP32 que monitorea la disponibilidad de a
 9. [Uso de herramientas de IA](9.-Uso-de-Herramientas-de-Inteligencia-Artificial)
 10. [Referencias (IEEE)](Referencias)
 
-Repositorio: [LeMarsito02/IOTPROYECTOFINAL2CORTE](https://github.com/LeMarsito02/IOTPROYECTOFINAL2CORTE) · Primer corte: [wiki del Challenge #1](https://github.com/LeMarsito02/IOTPROYECTOFINAL1CORTE/wiki)
+Repositorio (tercer corte): [Juan100205/IOTPROYECTOFINAL3CORTE](https://github.com/Juan100205/IOTPROYECTOFINAL3CORTE) · Segundo corte: [LeMarsito02/IOTPROYECTOFINAL2CORTE](https://github.com/LeMarsito02/IOTPROYECTOFINAL2CORTE/wiki) · Primer corte: [wiki del Challenge #1](https://github.com/LeMarsito02/IOTPROYECTOFINAL1CORTE/wiki)
